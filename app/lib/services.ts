@@ -5,7 +5,6 @@ const map: Record<string, [id: string, name: string]> = {
   "tredar-pos": ["web", "web applications"],
   inkznpaint: ["web", "web applications"],
   eventhome: ["web", "web applications"],
-  upsert: ["backends", "backends and APIs"],
   "upsert-scout": ["backends", "backends and APIs"],
   "open-source-the-standard": ["backends", "backends and APIs"],
   "smarttasker-indonesia": ["mobile", "mobile development"],
