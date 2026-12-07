@@ -37,7 +37,7 @@ const services = [
     ],
     get: ["Fast pages built for search", "Updates without calling a developer", "Sales that continue when the network drops"],
     tech: "Next.js · React · TypeScript · WooCommerce",
-    work: [["jojo-express", "Cargo booking and tracking"], ["tredar-pos", "Point of sale"], ["inkznpaint", "Online print store"], ["eventhome", "Ticketing"]],
+    work: [["jojo-express", "Cargo booking and tracking"], ["tredar-pos", "Point of sale and online store"], ["inkznpaint", "Online print store"], ["eventhome", "Ticketing"]],
   },
   {
     id: "backends",
@@ -111,7 +111,7 @@ const clients = [
 const faqs: [string, string][] = [
   [
     "Who is Abdulsamad Osunlana?",
-    "Abdulsamad Osunlana is a Senior Software Engineer working with teams worldwide, and the founder of Upsert Labs. He has built software since 2019, works with Aspen Publishing, a US publisher, and built products such as Tredar, EventHome, Upsert and Upsert Scout.",
+    "Abdulsamad Osunlana is a Senior Software Engineer working with teams worldwide, and the founder of Upsert Labs. He has built software since 2019, works with Aspen Publishing, a US publisher, and built products such as Tredar, EventHome and Upsert Scout.",
   ],
   [
     "Can I hire you as a freelance or contract developer?",
@@ -119,7 +119,7 @@ const faqs: [string, string][] = [
   ],
   [
     "What is Upsert Labs?",
-    "Upsert Labs is a software studio run by Abdulsamad Osunlana. It builds web applications, backends and APIs, mobile apps and AI assistants. It runs its own products, Upsert, EventHome and Upsert Scout, and takes on client projects from research and design to a full build. Recent client builds are Jojo Express, a cargo platform live at jojosolutions.com, and the Inkz 'N' Paint online print store.",
+    "Upsert Labs is a software studio run by Abdulsamad Osunlana. It builds web applications, backends and APIs, mobile apps and AI assistants. It runs its own products, Tredar, EventHome and Upsert Scout, and takes on client projects from research and design to a full build. Recent client builds are Jojo Express, a cargo platform live at jojosolutions.com, and the Inkz 'N' Paint online print store.",
   ],
   [
     "Do you work with clients in other countries?",
@@ -135,7 +135,7 @@ const faqs: [string, string][] = [
   ],
   [
     "Can you integrate Paystack into my product?",
-    "Yes. EventHome uses Paystack split payments, so organisers are paid straight into their own accounts. Upsert bills merchants monthly with Paystack subscriptions. In both, every payment is checked against its order and confirmed once.",
+    "Yes. EventHome uses Paystack split payments, so organisers are paid straight into their own accounts. Upsert, now part of Tredar, billed merchants monthly with Paystack subscriptions. In both, every payment is checked against its order and confirmed once.",
   ],
   [
     "How do you stop double charges and overselling?",
@@ -287,7 +287,7 @@ export default function Services() {
         <section className="sv-studio" aria-labelledby="studio">
           <h2 id="studio">About Upsert Labs</h2>
           <p className="sv-say">
-            Upsert Labs builds and runs its own products, <Link href="/work/upsert">Upsert</Link>,{" "}
+            Upsert Labs builds and runs its own products, <Link href="/work/tredar-pos">Tredar</Link>,{" "}
             <Link href="/work/eventhome">EventHome</Link> and <Link href="/work/upsert-scout">Upsert Scout</Link>, so the software we build for
             clients is software we would run ourselves.
           </p>

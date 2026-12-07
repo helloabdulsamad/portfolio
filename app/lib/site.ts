@@ -47,7 +47,7 @@ export const site = {
     name: "Upsert Labs",
     legalName: "Upsert Labs Limited",
     description:
-      "Upsert Labs is a software studio, founded by Abdulsamad Osunlana. It builds its own products, Upsert, EventHome and Upsert Scout, and takes client projects from research and design to a full build, then runs them after launch.",
+      "Upsert Labs is a software studio, founded by Abdulsamad Osunlana. It builds its own products, Tredar, EventHome and Upsert Scout, and takes client projects from research and design to a full build, then runs them after launch.",
     foundingDate: "2026-06",
   },
 } as const;
