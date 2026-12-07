@@ -10,7 +10,7 @@ window.PROJECTS = [
   "link": "https://www.tredar.app",
   "problem": "A till that depends on the internet stops working when the network drops, and the shop loses sales. Shops that also sell online keep stock in two places, so the numbers stop matching and the same item can be sold twice. Shop owners need one place to sell in the shop and online, with one stock count.",
   "role_text": "I designed, built, deployed and run Tredar. I am now rebuilding it as version 2 under Upsert Labs.",
-  "approach": "Version 1 is the offline till. It runs in the web browser, saves each sale on the device when the connection drops, syncs by itself when it returns, records each sale only once and sends stock changes to the shop's WooCommerce store. In November 2026 I merged Upsert, my managed online store platform, into Tredar. Version 2 brings both into one app: the POS dashboard as before, plus a Storefront section where the owner sets up their own online store and manages products, orders, discounts, delivery, payments and their own domain.",
+  "approach": "Version 1 is the offline till. It runs in the web browser, saves each sale on the device when the connection drops, syncs by itself when it returns, records each sale only once and sends stock changes to the shop's WooCommerce store. Version 2 brings the shop's own online store into the same app: the POS dashboard as before, plus a Storefront section where the owner sets up their own online store and manages products, orders, discounts, delivery, payments and their own domain.",
   "decisions": "I rebuilt the backend in C# and .NET on PostgreSQL, following The Standard, a strict method where every part is small and its tests are written first. The till stays offline first, while the online store works online only. In version 2, Tredar's stock record is the one truth and each online store follows it. An online order can be refused when stock runs out, but a till sale cannot, because it has already happened. I kept WooCommerce for the online stores instead of writing a shop engine, and each merchant still gets a separate store. Version 1 keeps running untouched until version 2 is ready, so shops are not disturbed while I build.",
   "outcome": "Version 1 has been in live use since February 2026. Once, an update crashed the server for every merchant. I rolled it back, repaired the bad data and made the update safe to run again. Through power cuts and network drops, the till keeps selling. Version 2 is in build and not yet live. The POS screens and most of the online store are built and tested. Stock sync between the till and the online store, billing and moving live shops across come next.",
   "tag": "Sell in the shop and online, from one stock count.",
@@ -57,34 +57,6 @@ window.PROJECTS = [
    "WhatsApp API",
    "Brevo",
    "Termii",
-   "Coolify"
-  ]
- },
- {
-  "slug": "upsert",
-  "name": "Upsert",
-  "oneLine": "Managed online stores for small businesses, with zero commission. Now the online store inside Tredar.",
-  "hook": "Upsert gave small businesses a ready online store for one flat monthly fee. They needed no tech skills, and Upsert took no commission on their sales. In November 2026 it became the online store inside Tredar.",
-  "role": "Founder and lead engineer, Upsert Labs",
-  "period": "Jun 2026 to Nov 2026",
-  "status": "Now part of Tredar",
-  "problem": "Small businesses want their own online store, but most cannot build one. The easy option is a marketplace, and marketplaces take a cut of every sale. A flat fee can only work if each store runs with very little manual work.",
-  "role_text": "I founded Upsert. I designed and built the platform, including the system that creates and runs every store, the merchant console and the store themes.",
-  "approach": "When a merchant subscribed, the platform set up their own WooCommerce store automatically, ready for naira and VAT. After that, it watched the health of each store, fixed common faults and tried every update on a test store before rolling it out.",
-  "decisions": "I built on WooCommerce, an open source shop software, instead of writing a shop engine from scratch. That got Upsert to market much faster. Each merchant also got a separate store, so a problem in one store could not spread to the others, and each store could be restored on its own.",
-  "outcome": "I built Upsert in about 100 days, from June to October 2026, and its product site, merchant console and platform all went live. In November 2026 I merged it into Tredar. Its store setup, health checks and themes become the Storefront section of Tredar version 2, now in build, so a shop owner can run the till and the online store from one account.",
-  "tag": "Your own online store. Now part of Tredar.",
-  "ink": "#1f3a2e",
-  "paper": "#eef3ef",
-  "shot": "img/work/upsert.webp",
-  "tech": [
-   "C#",
-   ".NET 10",
-   "PostgreSQL",
-   "Next.js",
-   "WooCommerce",
-   "Paystack",
-   "Docker",
    "Coolify"
   ]
  },

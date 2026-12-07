@@ -54,7 +54,7 @@ const services = [
     ],
     get: ["Each payment confirmed once", "New features that do not break old ones", "Low running costs"],
     tech: "C# · .NET · ASP.NET Core · Node.js · PostgreSQL · Docker",
-    work: [["upsert", "Store platform"], ["upsert-scout", "Job alerts"], ["open-source-the-standard", "Open source"]],
+    work: [["upsert-scout", "Job alerts"], ["open-source-the-standard", "Open source"]],
   },
   {
     id: "mobile",
@@ -135,7 +135,7 @@ const faqs: [string, string][] = [
   ],
   [
     "Can you integrate Paystack into my product?",
-    "Yes. EventHome uses Paystack split payments, so organisers are paid straight into their own accounts. Upsert, now part of Tredar, billed merchants monthly with Paystack subscriptions. In both, every payment is checked against its order and confirmed once.",
+    "Yes. EventHome uses Paystack split payments, so organisers are paid straight into their own accounts. Every payment is checked against its order and confirmed once.",
   ],
   [
     "How do you stop double charges and overselling?",
